@@ -1,0 +1,3 @@
+Machine learning is the quiet engine behind many everyday decisions, learning patterns from data in much the same way humans learn from experience. 
+Instead of being explicitly programmed for every rule, an ML system improves as it sees more examples—spotting trends, correcting its own mistakes, and adapting to new situations. From recommending what you might watch next to detecting unusual activity in financial transactions, machine learning thrives on scale, turning massive amounts of raw data into predictions that get sharper over time. What makes it especially powerful is not just accuracy,
+but the ability to evolve as the world changes.

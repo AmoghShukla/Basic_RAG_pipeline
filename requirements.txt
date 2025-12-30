@@ -1,0 +1,12 @@
+langchain
+langchain-core
+langchain-community
+pypdf
+pymupdf
+
+# Sentence Transformer for embeddings
+sentence-transformers
+
+# Open Source vector database
+faiss-cpu
+chromadb 
